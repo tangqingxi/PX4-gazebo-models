@@ -860,7 +860,7 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
-    <link name="cs6">
+    <link name="cs2">
       <inertial>
         <mass>0.00000001</mass>
         <inertia>
@@ -871,14 +871,14 @@
           <iyz>0.0</iyz>
           <izz>0.00000001</izz>
         </inertia>
-        <pose>0.0 0 -0.0 0 -0 0</pose>
+        <pose>0 -0.0 -0.0 0 -0 0</pose>
       </inertial>
-      <pose>0.0345 0.059756 -0.1487769891 0 -0 1.046</pose>
+      <pose>0.0345 -0.059756 -0.1487769891 0 -0 0.5233</pose>
       <visual name="visual">
         <pose>0 0 0 0 -0 0</pose>
         <geometry>
           <box>
-            <size>0.085 0.005 0.05</size>
+            <size>0.005 0.085 0.05</size>
           </box>
         </geometry>
         <material>
@@ -910,37 +910,6 @@
         <geometry>
           <box>
             <size>0.085 0.005 0.05</size>
-          </box>
-        </geometry>
-        <material>
-          <script>
-            <name>Gazebo/Grey</name>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-          </script>
-        </material>
-        <transparency>0</transparency>
-        <cast_shadows>1</cast_shadows>
-      </visual>
-    </link>
-    <link name="cs2">
-      <inertial>
-        <mass>0.00000001</mass>
-        <inertia>
-          <ixx>0.00000001</ixx>
-          <ixy>0.0</ixy>
-          <iyy>0.00000001</iyy>
-          <ixz>0.0</ixz>
-          <iyz>0.0</iyz>
-          <izz>0.00000001</izz>
-        </inertia>
-        <pose>0 -0.0 -0.0 0 -0 0</pose>
-      </inertial>
-      <pose>0.0345 -0.059756 -0.1487769891 0 -0 0.5233</pose>
-      <visual name="visual">
-        <pose>0 0 0 0 -0 0</pose>
-        <geometry>
-          <box>
-            <size>0.005 0.085 0.05</size>
           </box>
         </geometry>
         <material>
@@ -1015,6 +984,37 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
+    <link name="cs6">
+      <inertial>
+        <mass>0.00000001</mass>
+        <inertia>
+          <ixx>0.00000001</ixx>
+          <ixy>0.0</ixy>
+          <iyy>0.00000001</iyy>
+          <ixz>0.0</ixz>
+          <iyz>0.0</iyz>
+          <izz>0.00000001</izz>
+        </inertia>
+        <pose>0.0 0 -0.0 0 -0 0</pose>
+      </inertial>
+      <pose>0.0345 0.059756 -0.1487769891 0 -0 1.046</pose>
+      <visual name="visual">
+        <pose>0 0 0 0 -0 0</pose>
+        <geometry>
+          <box>
+            <size>0.085 0.005 0.05</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Grey</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+        </material>
+        <transparency>0</transparency>
+        <cast_shadows>1</cast_shadows>
+      </visual>
+    </link>
     <link name="rotor">
       <inertial>
         <mass>0.000001836</mass>
@@ -1051,6 +1051,7 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
+    <!-- Each hinge +X points radially outward. Joint poses are relative to their child links. -->
     <joint name="cs1_joint" type="revolute">
       <parent>base_link</parent>
       <child>cs1</child>
@@ -1071,10 +1072,10 @@
         </ode>
       </physics>
     </joint>
-    <joint name="cs6_joint" type="revolute">
+    <joint name="cs2_joint" type="revolute">
       <parent>base_link</parent>
-      <child>cs6</child>
-      <pose>0 0 -0.0 0 -0 0</pose>
+      <child>cs2</child>
+      <pose>0 0 -0.0 0 -0 -1.5704975512</pose>
       <axis>
         <xyz>1 0 0</xyz>
         <limit>
@@ -1094,29 +1095,9 @@
     <joint name="cs3_joint" type="revolute">
       <parent>base_link</parent>
       <child>cs3</child>
-      <pose>0 0 -0.0 0 -0 0</pose>
+      <pose>0 0 -0.0 0 -0 -3.1403951024</pose>
       <axis>
-        <xyz>-1 0 0</xyz>
-        <limit>
-          <lower>-0.3491</lower>
-          <upper>0.3491</upper>
-        </limit>
-        <dynamics>
-          <damping>1.0</damping>
-        </dynamics>
-      </axis>
-      <physics>
-        <ode>
-          <implicit_spring_damper>1</implicit_spring_damper>
-        </ode>
-      </physics>
-    </joint>
-    <joint name="cs2_joint" type="revolute">
-      <parent>base_link</parent>
-      <child>cs2</child>
-      <pose>0 0 -0.0 0 -0 0</pose>
-      <axis>
-        <xyz>0 -1 0</xyz>
+        <xyz>1 0 0</xyz>
         <limit>
           <lower>-0.3491</lower>
           <upper>0.3491</upper>
@@ -1134,9 +1115,9 @@
     <joint name="cs4_joint" type="revolute">
       <parent>base_link</parent>
       <child>cs4</child>
-      <pose>0 0 -0.0 0 -0 0</pose>
+      <pose>0 0 -0.0 0 -0 3.1415926536</pose>
       <axis>
-        <xyz>-1 0 0</xyz>
+        <xyz>1 0 0</xyz>
         <limit>
           <lower>-0.3491</lower>
           <upper>0.3491</upper>
@@ -1154,9 +1135,29 @@
     <joint name="cs5_joint" type="revolute">
       <parent>base_link</parent>
       <child>cs5</child>
-      <pose>0 0 -0.0 0 -0 0</pose>
+      <pose>0 0 -0.0 0 -0 1.5710951024</pose>
       <axis>
-        <xyz>0 1 0</xyz>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-0.3491</lower>
+          <upper>0.3491</upper>
+        </limit>
+        <dynamics>
+          <damping>1.0</damping>
+        </dynamics>
+      </axis>
+      <physics>
+        <ode>
+          <implicit_spring_damper>1</implicit_spring_damper>
+        </ode>
+      </physics>
+    </joint>
+    <joint name="cs6_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>cs6</child>
+      <pose>0 0 -0.0 0 -0 0.0011975512</pose>
+      <axis>
+        <xyz>1 0 0</xyz>
         <limit>
           <lower>-0.3491</lower>
           <upper>0.3491</upper>
@@ -1241,13 +1242,13 @@
       <cla_stall>0</cla_stall>
       <cda_stall>0.0</cda_stall>
       <cma_stall>0</cma_stall>
-      <cp>0.0345 0.059756 -0.156</cp>
+      <cp>0.0345 -0.059756 -0.156</cp>
       <area>0.00693</area>
       <air_density>1.2041</air_density>
       <forward>0 0 1</forward>
-      <upward>0.866 -0.5 0</upward>
+      <upward>-0.866 -0.5 0</upward>
       <link_name>base_link</link_name>
-      <control_joint_name>cs6_joint</control_joint_name>
+      <control_joint_name>cs2_joint</control_joint_name>
       <control_joint_rad_to_cl>1.7266</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
     </plugin>
@@ -1275,33 +1276,6 @@
       <upward>-0.866 0.5 0</upward>
       <link_name>base_link</link_name>
       <control_joint_name>cs3_joint</control_joint_name>
-      <control_joint_rad_to_cl>1.7266</control_joint_rad_to_cl>
-      <windSubTopic>world_wind</windSubTopic>
-    </plugin>
-    <plugin name="px4::DuctedFanLiftDrag" filename="libDuctedFanLiftDragPlugin.dylib">
-      <propeller_wind_map>
-        <propeller>
-          <joint>rotor_joint</joint>
-          <k_v>0.01624</k_v>
-          <rotorVelocitySlowdownSim>20</rotorVelocitySlowdownSim>
-        </propeller>
-        <wash_only>false</wash_only>
-      </propeller_wind_map>
-      <a0>0</a0>
-      <cla>0</cla>
-      <cda>0</cda>
-      <cma>0</cma>
-      <alpha_stall>0.6</alpha_stall>
-      <cla_stall>0</cla_stall>
-      <cda_stall>0.0</cda_stall>
-      <cma_stall>0</cma_stall>
-      <cp>0.0345 -0.059756 -0.156</cp>
-      <area>0.00693</area>
-      <air_density>1.2041</air_density>
-      <forward>0 0 1</forward>
-      <upward>-0.866 -0.5 0</upward>
-      <link_name>base_link</link_name>
-      <control_joint_name>cs2_joint</control_joint_name>
       <control_joint_rad_to_cl>1.7266</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
     </plugin>
@@ -1356,6 +1330,33 @@
       <upward>0.866 0.5 0</upward>
       <link_name>base_link</link_name>
       <control_joint_name>cs5_joint</control_joint_name>
+      <control_joint_rad_to_cl>1.7266</control_joint_rad_to_cl>
+      <windSubTopic>world_wind</windSubTopic>
+    </plugin>
+    <plugin name="px4::DuctedFanLiftDrag" filename="libDuctedFanLiftDragPlugin.dylib">
+      <propeller_wind_map>
+        <propeller>
+          <joint>rotor_joint</joint>
+          <k_v>0.01624</k_v>
+          <rotorVelocitySlowdownSim>20</rotorVelocitySlowdownSim>
+        </propeller>
+        <wash_only>false</wash_only>
+      </propeller_wind_map>
+      <a0>0</a0>
+      <cla>0</cla>
+      <cda>0</cda>
+      <cma>0</cma>
+      <alpha_stall>0.6</alpha_stall>
+      <cla_stall>0</cla_stall>
+      <cda_stall>0.0</cda_stall>
+      <cma_stall>0</cma_stall>
+      <cp>0.0345 0.059756 -0.156</cp>
+      <area>0.00693</area>
+      <air_density>1.2041</air_density>
+      <forward>0 0 1</forward>
+      <upward>0.866 -0.5 0</upward>
+      <link_name>base_link</link_name>
+      <control_joint_name>cs6_joint</control_joint_name>
       <control_joint_rad_to_cl>1.7266</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
     </plugin>

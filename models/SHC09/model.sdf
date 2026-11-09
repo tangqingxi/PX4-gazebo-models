@@ -883,40 +883,6 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
-    <link name="CS4">
-      <inertial>
-        <mass>0.00000001</mass>
-        <inertia>
-          <ixx>0.000001</ixx>
-          <ixy>0.0</ixy>
-          <iyy>0.000001</iyy>
-          <ixz>0.0</ixz>
-          <iyz>0.0</iyz>
-          <izz>0.000001</izz>
-        </inertia>
-        <pose>-0.073 0 -0.174479 0 -0 0</pose>
-      </inertial>
-      <visual name="visual">
-        <pose>0 0 0 0 -0 3.1415926</pose>
-        <geometry>
-          <mesh>
-            <uri>model://SHC09/meshes/control surface-60-80-1.STL</uri>
-            <scale>1 1 1</scale>
-          </mesh>
-        </geometry>
-        <material>
-          <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <shader type="pixel" />
-          <emissive>0 0 0 1</emissive>
-        </material>
-        <transparency>0</transparency>
-        <cast_shadows>1</cast_shadows>
-      </visual>
-    </link>
     <link name="link_30">
       <inertial>
         <mass>0.00000001</mass>
@@ -1049,74 +1015,6 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
-    <link name="CS3">
-      <inertial>
-        <mass>0.00000001</mass>
-        <inertia>
-          <ixx>0.000001</ixx>
-          <ixy>0.0</ixy>
-          <iyy>0.000001</iyy>
-          <ixz>0.0</ixz>
-          <iyz>0.0</iyz>
-          <izz>0.000001</izz>
-        </inertia>
-        <pose>-0.036849 0.063825 -0.174479 0 -0 0</pose>
-      </inertial>
-      <visual name="visual">
-        <pose>0 0 0 0 -0 3.1415926</pose>
-        <geometry>
-          <mesh>
-            <uri>model://SHC09/meshes/control surface-60-80-2.STL</uri>
-            <scale>1 1 1</scale>
-          </mesh>
-        </geometry>
-        <material>
-          <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <shader type="pixel" />
-          <emissive>0 0 0 1</emissive>
-        </material>
-        <transparency>0</transparency>
-        <cast_shadows>1</cast_shadows>
-      </visual>
-    </link>
-    <link name="CS2">
-      <inertial>
-        <mass>0.00000001</mass>
-        <inertia>
-          <ixx>0.000001</ixx>
-          <ixy>0.0</ixy>
-          <iyy>0.000001</iyy>
-          <ixz>0.0</ixz>
-          <iyz>0.0</iyz>
-          <izz>0.000001</izz>
-        </inertia>
-        <pose>0.036849 0.063825 -0.174479 0 -0 0</pose>
-      </inertial>
-      <visual name="visual">
-        <pose>0 0 0 0 -0 3.1415926</pose>
-        <geometry>
-          <mesh>
-            <uri>model://SHC09/meshes/control surface-60-80-3.STL</uri>
-            <scale>1 1 1</scale>
-          </mesh>
-        </geometry>
-        <material>
-          <lighting>1</lighting>
-          <script>
-            <uri>file://media/materials/scripts/gazebo.material</uri>
-            <name>Gazebo/Grey</name>
-          </script>
-          <shader type="pixel" />
-          <emissive>0 0 0 1</emissive>
-        </material>
-        <transparency>0</transparency>
-        <cast_shadows>1</cast_shadows>
-      </visual>
-    </link>
     <link name="CS1">
       <inertial>
         <mass>0.00000001</mass>
@@ -1151,7 +1049,7 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
-    <link name="CS6">
+    <link name="CS2">
       <inertial>
         <mass>0.00000001</mass>
         <inertia>
@@ -1185,7 +1083,7 @@
         <cast_shadows>1</cast_shadows>
       </visual>
     </link>
-    <link name="CS5">
+    <link name="CS3">
       <inertial>
         <mass>0.00000001</mass>
         <inertia>
@@ -1203,6 +1101,108 @@
         <geometry>
           <mesh>
             <uri>model://SHC09/meshes/control surface-60-80-6.STL</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <lighting>1</lighting>
+          <script>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+            <name>Gazebo/Grey</name>
+          </script>
+          <shader type="pixel" />
+          <emissive>0 0 0 1</emissive>
+        </material>
+        <transparency>0</transparency>
+        <cast_shadows>1</cast_shadows>
+      </visual>
+    </link>
+    <link name="CS4">
+      <inertial>
+        <mass>0.00000001</mass>
+        <inertia>
+          <ixx>0.000001</ixx>
+          <ixy>0.0</ixy>
+          <iyy>0.000001</iyy>
+          <ixz>0.0</ixz>
+          <iyz>0.0</iyz>
+          <izz>0.000001</izz>
+        </inertia>
+        <pose>-0.073 0 -0.174479 0 -0 0</pose>
+      </inertial>
+      <visual name="visual">
+        <pose>0 0 0 0 -0 3.1415926</pose>
+        <geometry>
+          <mesh>
+            <uri>model://SHC09/meshes/control surface-60-80-1.STL</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <lighting>1</lighting>
+          <script>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+            <name>Gazebo/Grey</name>
+          </script>
+          <shader type="pixel" />
+          <emissive>0 0 0 1</emissive>
+        </material>
+        <transparency>0</transparency>
+        <cast_shadows>1</cast_shadows>
+      </visual>
+    </link>
+    <link name="CS5">
+      <inertial>
+        <mass>0.00000001</mass>
+        <inertia>
+          <ixx>0.000001</ixx>
+          <ixy>0.0</ixy>
+          <iyy>0.000001</iyy>
+          <ixz>0.0</ixz>
+          <iyz>0.0</iyz>
+          <izz>0.000001</izz>
+        </inertia>
+        <pose>-0.036849 0.063825 -0.174479 0 -0 0</pose>
+      </inertial>
+      <visual name="visual">
+        <pose>0 0 0 0 -0 3.1415926</pose>
+        <geometry>
+          <mesh>
+            <uri>model://SHC09/meshes/control surface-60-80-2.STL</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <lighting>1</lighting>
+          <script>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+            <name>Gazebo/Grey</name>
+          </script>
+          <shader type="pixel" />
+          <emissive>0 0 0 1</emissive>
+        </material>
+        <transparency>0</transparency>
+        <cast_shadows>1</cast_shadows>
+      </visual>
+    </link>
+    <link name="CS6">
+      <inertial>
+        <mass>0.00000001</mass>
+        <inertia>
+          <ixx>0.000001</ixx>
+          <ixy>0.0</ixy>
+          <iyy>0.000001</iyy>
+          <ixz>0.0</ixz>
+          <iyz>0.0</iyz>
+          <izz>0.000001</izz>
+        </inertia>
+        <pose>0.036849 0.063825 -0.174479 0 -0 0</pose>
+      </inertial>
+      <visual name="visual">
+        <pose>0 0 0 0 -0 3.1415926</pose>
+        <geometry>
+          <mesh>
+            <uri>model://SHC09/meshes/control surface-60-80-3.STL</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -1427,9 +1427,9 @@
         </ode>
       </physics>
     </joint>
-    <joint name="CS6_joint" type="revolute">
+    <joint name="CS2_joint" type="revolute">
       <parent>base_link</parent>
-      <child>CS6</child>
+      <child>CS2</child>
       <pose>0 0 -0.158 0 -0 -1.0472</pose>
       <axis>
         <xyz>1 0 0</xyz>
@@ -1447,9 +1447,9 @@
         </ode>
       </physics>
     </joint>
-    <joint name="CS5_joint" type="revolute">
+    <joint name="CS3_joint" type="revolute">
       <parent>base_link</parent>
-      <child>CS5</child>
+      <child>CS3</child>
       <pose>0 0 -0.158 0 -0 -2.0944</pose>
       <axis>
         <xyz>1 0 0</xyz>
@@ -1487,9 +1487,9 @@
         </ode>
       </physics>
     </joint>
-    <joint name="CS3_joint" type="revolute">
+    <joint name="CS5_joint" type="revolute">
       <parent>base_link</parent>
-      <child>CS3</child>
+      <child>CS5</child>
       <pose>0 0 -0.158 0 0 2.0944</pose>
       <axis>
         <xyz>1 0 0</xyz>
@@ -1507,9 +1507,9 @@
         </ode>
       </physics>
     </joint>
-    <joint name="CS2_joint" type="revolute">
+    <joint name="CS6_joint" type="revolute">
       <parent>base_link</parent>
-      <child>CS2</child>
+      <child>CS6</child>
       <pose>0 0 -0.158 0 0 1.0472</pose>
       <axis>
         <xyz>1 0 0</xyz>
@@ -1633,11 +1633,7 @@
       <control_surface_force_coeff>0.0032</control_surface_force_coeff>
       <control_surface_arm_l1>0.267</control_surface_arm_l1>
       <control_surface_arm_l2>0.066</control_surface_arm_l2>
-      <control_effectiveness_matrix>
-       -1.0     -0.5        0.5        1.0   0.5        -0.5
-        0.0    0.8660254   0.8660254   0.0  -0.8660254 -0.8660254
-        1.0      1.0        1.0        1.0   1.0        1.0
-      </control_effectiveness_matrix>
+      <control_surface_layout>frd_clockwise</control_surface_layout>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>0</motorNumber>
       <ductSplineDtFile>model://SHC09/duct_spline_dt.csv</ductSplineDtFile>
