@@ -745,9 +745,6 @@
       <control_joint_rad_to_cl>1.70864541647572</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
       <cm_delta>0</cm_delta>
-      <axial_flow_only>true</axial_flow_only>
-      <axial_momentum_flow>true</axial_momentum_flow>
-      <axial_flow_axis>0 0 1</axial_flow_axis>
       <radial_symmetry>false</radial_symmetry>
       <reversible>true</reversible>
     </plugin>
@@ -778,9 +775,6 @@
       <control_joint_rad_to_cl>1.70864541647572</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
       <cm_delta>0</cm_delta>
-      <axial_flow_only>true</axial_flow_only>
-      <axial_momentum_flow>true</axial_momentum_flow>
-      <axial_flow_axis>0 0 1</axial_flow_axis>
       <radial_symmetry>false</radial_symmetry>
       <reversible>true</reversible>
     </plugin>
@@ -811,9 +805,6 @@
       <control_joint_rad_to_cl>1.70864541647572</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
       <cm_delta>0</cm_delta>
-      <axial_flow_only>true</axial_flow_only>
-      <axial_momentum_flow>true</axial_momentum_flow>
-      <axial_flow_axis>0 0 1</axial_flow_axis>
       <radial_symmetry>false</radial_symmetry>
       <reversible>true</reversible>
     </plugin>
@@ -844,9 +835,6 @@
       <control_joint_rad_to_cl>1.70864541647572</control_joint_rad_to_cl>
       <windSubTopic>world_wind</windSubTopic>
       <cm_delta>0</cm_delta>
-      <axial_flow_only>true</axial_flow_only>
-      <axial_momentum_flow>true</axial_momentum_flow>
-      <axial_flow_axis>0 0 1</axial_flow_axis>
       <radial_symmetry>false</radial_symmetry>
       <reversible>true</reversible>
     </plugin>
