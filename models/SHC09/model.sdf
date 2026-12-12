@@ -1650,9 +1650,24 @@
       <qgc_config>true</qgc_config>
     </plugin>
     <static>0</static>
+    <!-- Experimental execution-side deflection bias: PX4 servo commands enter on
+         servo_N, a runtime bias from servo_bias is added here, and the result is
+         forwarded to the joint position controllers on servo_cmd_N. Set
+         PX4_SERVO_BIAS_LOG to record raw/biassed/actual joint angles. -->
+    <plugin name="px4::ServoBiasPlugin" filename="ServoBiasPlugin">
+      <control_joint_name_1>CS1_joint</control_joint_name_1>
+      <control_joint_name_2>CS2_joint</control_joint_name_2>
+      <control_joint_name_3>CS3_joint</control_joint_name_3>
+      <control_joint_name_4>CS4_joint</control_joint_name_4>
+      <control_joint_name_5>CS5_joint</control_joint_name_5>
+      <control_joint_name_6>CS6_joint</control_joint_name_6>
+      <bias_topic>servo_bias</bias_topic>
+      <max_angle_deg>40.0</max_angle_deg>
+      <log_rate>100.0</log_rate>
+    </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS1_joint</joint_name>
-      <sub_topic>servo_0</sub_topic>
+      <sub_topic>servo_cmd_0</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
@@ -1661,7 +1676,7 @@
     </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS2_joint</joint_name>
-      <sub_topic>servo_1</sub_topic>
+      <sub_topic>servo_cmd_1</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
@@ -1670,7 +1685,7 @@
     </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS3_joint</joint_name>
-      <sub_topic>servo_2</sub_topic>
+      <sub_topic>servo_cmd_2</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
@@ -1679,7 +1694,7 @@
     </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS4_joint</joint_name>
-      <sub_topic>servo_3</sub_topic>
+      <sub_topic>servo_cmd_3</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
@@ -1688,7 +1703,7 @@
     </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS5_joint</joint_name>
-      <sub_topic>servo_4</sub_topic>
+      <sub_topic>servo_cmd_4</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
@@ -1697,7 +1712,7 @@
     </plugin>
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>CS6_joint</joint_name>
-      <sub_topic>servo_5</sub_topic>
+      <sub_topic>servo_cmd_5</sub_topic>
       <p_gain>50</p_gain>
       <i_gain>0</i_gain>
       <d_gain>0</d_gain>
